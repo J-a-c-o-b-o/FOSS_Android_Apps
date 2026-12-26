@@ -1,5 +1,6 @@
 # FOSS_Android_Apps
 Alternatives apps respecting privacy
+- Cooking / Recetas --> Annapurna https://github.com/ShashankS1011/Annapurna.  https://github.com/ShashankS1011/Annapurna/releases/latest.
 - Stores --> F-droid https://f-droid.org/es/.  https://f-droid.org/F-Droid.apk. 
   Aurora Store https://f-droid.org/es/packages/com.aurora.store/.  https://f-droid.org/repo/com.aurora.store_65.apk. 
 - Navegador --> Brave https://apps.evozi.com/apk-downloader/?id=com.brave.browser.  https://github.com/brave/brave-browser/releases/tag/v1.76.73. 
